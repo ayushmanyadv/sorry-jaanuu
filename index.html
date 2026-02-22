@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Heartfelt Apology to Ridhii</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts-container" id="floating-hearts"></div>
+    
+    <!-- Soft Particles -->
+    <div class="particles-container" id="particles"></div>
+
+    <!-- INTRO SECTION -->
+    <section id="intro-section" class="section active">
+        <div class="glass-card intro-card">
+            <h1 class="main-heading fade-in">I Need to Tell You Something 💔</h1>
+            <p class="subtext fade-in-delay">Please read this with your beautiful heart...</p>
+            <button id="continue-btn" class="romantic-btn fade-in-delay-2">Continue My Love ❤️</button>
+        </div>
+    </section>
+
+    <!-- MISTAKE SECTION -->
+    <section id="mistake-section" class="section">
+        <div class="glass-card mistake-card">
+            <h2 class="mistake-title shake">My Mistakes...</h2>
+            <div class="mistakes-container">
+                <p class="mistake-text typing-text" data-text="I am sorry I didn't tell you about my past.">I am sorry I didn't tell you about my past.</p>
+                <p class="mistake-text typing-text" data-text="I never wanted to hurt you.">I never wanted to hurt you.</p>
+                <p class="mistake-text typing-text" data-text="The screenshots were not mine, they belonged to my friend.">The screenshots were not mine, they belonged to my friend.</p>
+                <p class="mistake-text typing-text" data-text="I regret not clearing things earlier.">I regret not clearing things earlier.</p>
+                <p class="mistake-text typing-text" data-text="I understand why you felt hurt.">I understand why you felt hurt.</p>
+                <p class="mistake-text typing-text" data-text="when you were angry i was not consoling you, i was just worried about you.">when you were angry i was not consoling you, i was just worried about you.</p>
+                <p class="mistake-text typing-text" data-text="I promise to be more honest and truthful in the future.">I promise to be more honest and truthful in the future.</p>            </div>
+            <button id="apologize-btn" class="romantic-btn fade-in-delay-3">Read My Heartfelt Apology</button>
+        </div>
+        <!-- Floating broken hearts -->
+        <div class="broken-hearts" id="broken-hearts"></div>
+    </section>
+
+    <!-- APOLOGY SECTION -->
+    <section id="apology-section" class="section">
+        <div class="glass-card apology-card">
+            <div class="crying-image-container">
+                <div class="crying-photo-placeholder" id="crying-photo">
+                    <!-- Replace placeholder with actual image -->
+                    <img src="us.jpg" alt="Ayushman crying" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+                    <!-- <div class="photo-text">Ayushman's crying photo will appear here</div> -->
+                </div>
+            </div>
+            <p class="apology-text">I am truly sorry. I regret everything. Please forgive me, my love. I can't lose you.<br>Mujhe pata hai ki maine tumhe hurt kiya hai, aur main is baat se bhaag nahi raha.
+Main apni galti accept karta hoon.
+
+Mujhe apne past ke baare mein tumhe pehle hi bata dena chahiye tha. Transparency relationship ki foundation hoti hai, aur main wahan clear nahi tha. Chahe mera intention galat nahi tha, lekin meri approach galat thi. Aur uska impact tum par pada — uske liye main genuinely sorry hoon.
+
+Jo screenshots ka issue hua, woh mere nahi the. Woh mere friend ke the. Lekin mujhe yeh samajhna chahiye tha ki situation tumhari nazar se alag dikh rahi thi. Main turant clarity de sakta tha, lekin maine delay kiya. Aur wahi delay misunderstanding ban gaya. That is on me.
+
+Main excuses nahi de raha. Main bas responsibility le raha hoon.
+
+Trust build karna mushkil hota hai aur todna bahut aasaan. Main kabhi tumhara trust break nahi karna chahta tha. Agar meri kisi bhi action ne tumhe insecure, disrespected, ya secondary feel karwaya, toh main uske liye accountable hoon.
+
+Main yeh nahi keh raha ki tum turant sab bhool jao. Main bas yeh keh raha hoon ki mujhe ek fair chance do apni consistency aur honesty prove karne ka.
+
+Relationship sirf love se nahi chalti — clarity, respect, aur maturity bhi chahiye hoti hai. Aur main ready hoon grow karne ke liye, improve karne ke liye, aur better partner banne ke liye.
+
+Tum important ho. Aur main iss relationship ko seriously leta hoon.
+
+Agar tum mujhe maaf karne ka decision leti ho, main ensure karunga ki aage se kabhi bhi transparency compromise na ho.
+
+— Tumhara, with honesty.</p>
+            <!-- Music button removed -->
+            <!-- DEBUG: Add direct navigation button -->
+            <div style="margin-top: 30px; text-align: center;">
+                <button id="debug-forgive" class="romantic-btn" style="background: #9c27b0; padding: 12px 25px; font-size: 1.1rem;">jaaanuuuuu yahah dhekho ispe click kro please</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORGIVENESS SECTION -->
+    <section id="forgiveness-section" class="section">
+        <div class="glass-card forgiveness-card">
+            <h2 class="forgiveness-question">Did you forgive me,betuuuuuuuuuu? 🥺</h2>
+            <div class="forgiveness-buttons">
+                <button id="yes-btn" class="forgive-btn yes-btn">💖 YES, My Bachaa</button>
+                <button id="no-btn" class="forgive-btn no-btn">💔 No</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Response Overlays -->
+    <div id="yes-overlay" class="response-overlay">
+        <div class="kiss-container">
+            <div class="kiss-animation" id="kiss-animation">💋</div>
+            <p class="happy-text">You made me the happiest person alive ❤️<br>Thank you for believing in me.<br>I am forever grateful<br>for this beautiful love.<br>Together we are unbeatable.<br>Ayushman and Ridhii, forever and always.<br>and the main part is from now i wont hide anything from not even a small thing, i will inform you about everything</p>
+            <!-- Add crying image to YES response -->
+            <div class="crying-image-small" style="margin: 20px auto; width: 180px; height: 180px; border-radius: 50%; background: rgba(255,255,255,0.2); display: flex; align-items: center; justify-content: center; border: 2px solid rgba(255,255,255,0.3); overflow: hidden;">
+                <img src="baby.jpg" alt="Ayushman" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <!-- Add go back button to YES response -->
+            <button id="yes-go-back-btn" class="romantic-btn" style="margin-top: 25px; background: #ff6b9d; padding: 12px 25px; font-size: 1.1rem;">piche jana hai abhi bhi</button>
+        </div>
+    </div>
+
+    <div id="no-overlay" class="response-overlay dark">
+        <div class="crying-response">
+            <div class="crying-image-small" style="width: 180px; height: 180px; border-radius: 50%; background: rgba(255,255,255,0.2); margin: 0 auto 25px; display: flex; align-items: center; justify-content: center; border: 2px solid rgba(255,255,255,0.3); overflow: hidden;">
+                <img src="crying.png" alt="Ayushman pleading" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <p class="pleading-text">Please please forgive me babyyyyy 🥺😭<br>mao to apka chotaa sa bachaa hu naa please maaf kr doooo pleaseeeeee betuuuuuuuuuuuuuuuuu<br> apen bache ko maaf kr di betuu pleassssssseeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee</p>
+            <button id="go-back-btn" class="romantic-btn" style="margin-top: 20px; background: #ff6b9d;">ek baar soch lo jaaanuuuuu pleassssssseeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee</button>
+        </div>
+    </div>
+
+    <!-- Optional Background Music -->
+    <audio id="background-music" loop>
+        <source src="emotional-piano.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
